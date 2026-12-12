@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @selash-sunny
+- 👋 Hi, I’m @selashsunny
 - 👀 I’m interested in Cyber Security, Programming, Machine learning, Python
 - 🌱 I’m currently learning Hacking
 - 💞️ I’m looking to collaborate on some projects
