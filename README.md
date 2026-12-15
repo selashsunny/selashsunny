@@ -82,16 +82,7 @@ I support Real Madrid 👿 and Brazil 😎.
 
 ### 📈 My GitHub Stats
 
-| <a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api?username=selashsunny&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Anurag's github stats" /></a> | <a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selashsunny&layout=compact&theme=buefy&hide_border=true" /></a> |
-| ------------- | ------------- |
-
-<a href="https://selashsunny.github.io/Anonelite-Interface" target="_blank">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=selashsunny&repo=Anonelite-Interface&theme=dracula" />
-</a>
-<a href="https://selashsunny.github.io/Blackhat-Interface" target="_blank">
- <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=selashsunny&repo=Blackhat-Interface&theme=dracula" />
-</a>
-<div align="center">
+<a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api?username=selashsunny&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Selash github stats" /></a> | <a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selashsunny&layout=compact&theme=buefy&hide_border=true" /></a> 
 
 ### Show some ❤️ by starring some of the repositories!
 </div>
