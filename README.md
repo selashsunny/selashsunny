@@ -82,7 +82,8 @@ I support Real Madrid 👿 and Brazil 😎.
 
 ### 📈 My GitHub Stats
 
-<a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api?username=selashsunny&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Selash github stats" /></a> | <a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selashsunny&layout=compact&theme=buefy&hide_border=true" /></a> 
+<a> <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=selashsunny&show_icons=true&locale=en&layout=compact" alt="selashsunny" /> </a>
+<a> <img align="center" src="https://github-readme-stats.vercel.app/api?username=selashsunny&show_icons=true&locale=en" alt="selashsunny" /> </a>
 
 ### Show some ❤️ by starring some of the repositories!
 </div>
