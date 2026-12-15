@@ -80,11 +80,10 @@ I support Real Madrid 👿 and Brazil 😎.
 
 <hr>
 
-<summary>📈 My GitHub Stats</summary>
+### 📈 My GitHub Stats
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=selashsunny&show_icons=true&theme=gotham" alt="selashsunny" />
-
-</br>
+| <a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api?username=selashsunny&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Anurag's github stats" /></a> | <a href="https://github.com/selashsunny/selashsunny"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selashsunny&layout=compact&theme=buefy&hide_border=true" /></a> |
+| ------------- | ------------- |
 
 <a href="https://selashsunny.github.io/Anonelite-Interface" target="_blank">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=selashsunny&repo=Anonelite-Interface&theme=dracula" />
